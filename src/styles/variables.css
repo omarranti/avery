@@ -1,0 +1,39 @@
+/* Avery Studios — Brand Kit v1.0 */
+
+:root {
+  /* Primary */
+  --bg: #F4F0EB; /* Linen — page background */
+  --ink: #1A1714;
+  --cream: #FAF7F2;
+  --green: #1B4332; /* Bottega Green — signature */
+  --bottega-green: #1B4332;
+
+  /* Secondary */
+  --navy: #1B2A4A;
+  --terra: #B5623A;
+  --terracotta: #B5623A;
+  --blush: #C9A09A;
+  --gold: #8B7355;
+  --forest: #2D5A3D;
+
+  /* Accent — sparingly */
+  --fuchsia: #A63D6F;
+  --turq: #3A8C8C;
+
+  /* Ink opacity — use 60+ for body/small text readability */
+  --ink-80: rgba(26, 23, 20, 0.8);
+  --ink-70: rgba(26, 23, 20, 0.7);
+  --ink-60: rgba(26, 23, 20, 0.6);
+  --ink-50: rgba(26, 23, 20, 0.5);
+  --ink-35: rgba(26, 23, 20, 0.35);
+  --ink-15: rgba(26, 23, 20, 0.15);
+  --ink-08: rgba(26, 23, 20, 0.08);
+  --ink-04: rgba(26, 23, 20, 0.04);
+
+  /* Typography */
+  --display: "Bodoni Moda", Georgia, serif;
+  --body: "DM Sans", "Helvetica Neue", sans-serif;
+
+  /* Motion */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}

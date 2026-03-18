@@ -118,13 +118,16 @@ export default function Home() {
           </div>
         </div>
         <div className="hero-right">
-          <div className="bg-fill bg-green">
-            <div className="hero-image">
-              <span className="img-label">Campaign Image</span>
-              <span className="img-desc">
-                Denim loveseat in a sunlit LA interior with terrazzo floors and collected art
-              </span>
-            </div>
+          <img
+            src={`${import.meta.env.BASE_URL}images/hero-chair.png`}
+            alt="Denim chair in a sunlit LA interior with terrazzo floors and collected art"
+            className="hero-bg-img"
+          />
+          <div className="hero-image">
+            <span className="img-label">Campaign Image</span>
+            <span className="img-desc">
+              Denim chair in a sunlit LA interior with terrazzo floors and collected art
+            </span>
           </div>
         </div>
       </section>
@@ -159,7 +162,8 @@ export default function Home() {
 
           <div className="furniture-grid">
             <button type="button" className="furn-card furn-tall reveal" aria-label="View The Chair — Recycled denim, custom wash, made to order">
-              <div className="furn-visual bg-green">
+              <div className="furn-visual furn-visual--img">
+                <img src={`${import.meta.env.BASE_URL}images/hero-chair.png`} alt="The Chair in a sunlit interior with terrazzo and marble" />
                 <span className="ph-label">Lifestyle</span>
                 <span className="ph-desc">
                   Accent chair in a dramatic interior with art deco details and warm light
@@ -172,9 +176,10 @@ export default function Home() {
             </button>
             <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
               <button type="button" className="furn-card furn-square reveal reveal-d1" aria-label="View The Loveseat">
-                <div className="furn-visual bg-navy">
-                  <span className="ph-label">Detail</span>
-                  <span className="ph-desc">Close-up of denim texture, stitching, and slouchy form</span>
+                <div className="furn-visual furn-visual--img">
+                  <img src={`${import.meta.env.BASE_URL}images/chair-lifestyle.png`} alt="Denim chair with distressed wash in a minimalist interior" />
+                  <span className="ph-label">Lifestyle</span>
+                  <span className="ph-desc">Denim chair in a minimalist interior with warm light</span>
                 </div>
                 <div className="furn-info">
                   <div className="fi-name">The Loveseat</div>
@@ -319,9 +324,10 @@ export default function Home() {
 
         <div className="objects-scroll">
           <button type="button" className="obj-card reveal" aria-label="View Large Scale Pot — Ceramic, artist collaboration">
-            <div className="obj-visual bg-terra">
+            <div className="obj-visual obj-visual--img">
+              <img src={`${import.meta.env.BASE_URL}images/ceramic-jar.png`} alt="Large ceramic jar on wooden pedestal against forest green wall" />
               <span className="ph-label">Object</span>
-              <span className="ph-desc">Large ceramic pot on marble pedestal, natural light</span>
+              <span className="ph-desc">Large ceramic pot on wooden pedestal, gallery light</span>
             </div>
             <div className="obj-meta">
               <h4>Large Scale Pot</h4>

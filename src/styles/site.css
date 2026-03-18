@@ -178,16 +178,27 @@
   overflow: hidden;
 }
 
+.hero-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
 .hero-image {
   position: absolute;
   inset: 0;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
   flex-direction: column;
   gap: 12px;
   text-align: center;
   padding: 40px;
+  background: linear-gradient(0deg, rgba(26, 23, 20, 0.25) 0%, transparent 50%);
+  z-index: 1;
 }
 
 .hero-image .img-label {
@@ -210,6 +221,29 @@
   width: 100%;
   height: 100%;
   background: var(--green);
+}
+
+/* Furniture card with photo */
+.furn-visual--img {
+  position: relative;
+  min-height: 100%;
+}
+
+.furn-visual--img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+.furn-visual--img .ph-label,
+.furn-visual--img .ph-desc {
+  position: relative;
+  z-index: 1;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
 }
 
 @keyframes enter {
@@ -647,6 +681,28 @@
 
 .obj-card:hover .obj-visual {
   transform: scale(1.02);
+}
+
+/* Object card with photo */
+.obj-visual--img {
+  position: relative;
+}
+
+.obj-visual--img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+.obj-visual--img .ph-label,
+.obj-visual--img .ph-desc {
+  position: relative;
+  z-index: 1;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
 }
 
 .obj-visual .ph-label {
